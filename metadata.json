@@ -1,0 +1,6 @@
+{
+  "name": "Car Launcher",
+  "description": "Elegant and modern car launcher interface with customizable neon accents, custom keyboard, offline navigation, and YouTube online streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
